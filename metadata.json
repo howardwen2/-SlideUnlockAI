@@ -1,0 +1,5 @@
+{
+  "name": "SlideUnlock AI",
+  "description": "將無法編輯的 PDF（如 NotebookLM 輸出）透過 Gemini Vision AI 轉換為可編輯的 PowerPoint 簡報。",
+  "requestFramePermissions": []
+}
