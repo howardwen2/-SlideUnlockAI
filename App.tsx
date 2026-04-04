@@ -120,7 +120,7 @@ const App: React.FC = () => {
             
             <div className="flex items-center gap-4">
                <span className="text-xs font-medium px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400">
-                 Gemini 3 Flash
+                 {aiProvider === AiProvider.LOCAL ? '本地端 LLM' : 'Gemini 3 Flash'}
                </span>
                <a href="https://github.com/google-gemini" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white transition-colors">
                  <span className="sr-only">Help</span>
